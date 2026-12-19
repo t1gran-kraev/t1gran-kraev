@@ -1,7 +1,7 @@
 # Привет, я Тигран
 
 Делаю Telegram-ботов, мини-приложения и автоматизацию на Python.
-Беру задачи под ключ: от ТЗ до запуска на сервере.
+Здесь собраны мои проекты: что сделано, как работает и что можно посмотреть и попробовать.
 
 ### Что умею
 - **Telegram-боты:** запись клиентов, заявки, уведомления, админ-панели, Mini App
@@ -10,11 +10,12 @@
 - **Браузерные игры** на JavaScript
 
 ### Проекты
-- **[Портфолио](https://t1gran-kraev.github.io/)** — сайт с играми и калькулятором налогов
-- **[CoachAI](https://github.com/t1gran-kraev/CoachAI)** — десктоп-тренер с локальным ИИ, готовые сборки в Releases
-- **[HandWave](https://github.com/t1gran-kraev/HandWave)** — управление компьютером жестами через веб-камеру: курсор, клики, скролл
+- **[Портфолио](https://t1gran-kraev.github.io/)**: сайт с играми и калькулятором налогов
+- **[CoachAI](https://github.com/t1gran-kraev/CoachAI)**: десктоп-тренер с локальным ИИ, готовые сборки в Releases
+- **[HandWave](https://github.com/t1gran-kraev/HandWave)**: управление компьютером жестами через веб-камеру: курсор, клики, скролл
 
 ### Стек
 Python · aiogram · SQLite · JavaScript · Telegram Mini Apps · n8n · Linux
 
-Открыт для заказов: пишите через Freelancehunt.
+### Связаться
+Telegram: [@T1granKraev](https://t.me/T1granKraev). Пишите, если хотите обсудить проект или идею.
